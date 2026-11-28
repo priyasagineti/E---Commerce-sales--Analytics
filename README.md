@@ -122,6 +122,34 @@ Designed a three-page interactive sales analytics dashboard.
 4. Which countries generate the highest number of orders?
 5. How does customer contribution vary?
 6. Which geographic markets offer potential business opportunities?
+## 💡 Key Business Insights & Recommendations
+
+Based on the analysis of the Online Retail II dataset (2009–2011), the following business insights were identified:
+
+**1. Geographic Revenue Contribution**
+- The United Kingdom generated approximately £17.41 million, contributing 85.03% of total revenue.
+- EIRE, Netherlands, Germany, and France were among the other major revenue-generating markets.
+- **Recommendation:** Strengthen the UK market while exploring international expansion opportunities.
+
+**2. Top-Performing Product Analysis**
+- REGENCY CAKESTAND 3 TIER generated approximately £330,590 in revenue, making it the highest-revenue merchandise product.
+- WHITE HANGING HEART T-LIGHT HOLDER recorded the highest sales volume among the analyzed products, with 94,142 units sold.
+- **Recommendation:** Optimize inventory and promotional strategies based on product revenue and demand.
+
+**3. Monthly Revenue Trends**
+- November 2011 recorded the highest monthly revenue of approximately £1.50 million.
+- Revenue increased by 2.70% compared with November 2010.
+- **Recommendation:** Align seasonal inventory and marketing campaigns with historical sales patterns.
+
+**4. Customer Retention Analysis**
+- 4,255 out of 5,878 identified customers made repeat purchases.
+- The repeat customer rate was approximately 72.39%.
+- **Recommendation:** Improve customer loyalty through personalized offers and retention campaigns.
+
+**5. High-Value Customer Analysis**
+- The top 10 customers generated approximately £2.79 million in revenue.
+- These customers contributed 13.61% of total revenue.
+- **Recommendation:** Develop targeted retention strategies for high-value customers while expanding the customer base.
 
 ## 🧠 Skills Demonstrated
 
@@ -135,7 +163,6 @@ Interested in transforming complex datasets into actionable business insights an
 
 **GitHub:** https://github.com/priyasagineti
 **Linkedln :** https://www.linkedin.com/in/priya-sagineti-a171aa337/
-**LinkedIn:** Add your LinkedIn profile URL here.
 
 ---
 
