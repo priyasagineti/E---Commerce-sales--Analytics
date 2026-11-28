@@ -59,7 +59,7 @@ The analysis is designed to identify:
 - Geographic sales opportunities.
 
 ## Repository Structure
-- Python/ – Ecommerce - Python.py
+- Python/ – Ecommerce - 
 - SQL/ – SQL queries
 - PowerBI/ – Power BI dashboard
 - Dashboard_Screenshots/ – Dashboard images
