@@ -62,8 +62,8 @@ The analysis is designed to identify:
 - Python/ – Ecommerce - https://github.com/priyasagineti/E---Commerce-sales--Analytics/blob/main/Ecommerce%20-%20Python.py
 - SQL/ – SQL queries - https://github.com/priyasagineti/E---Commerce-sales--Analytics/blob/main/sql%20main%20project.sql
 - PowerBI/ – Power BI dashboard
-- Dashboard_Screenshots/ – Dashboard images
-- Dataset/ – Dataset source information
+- Dashboard_Screenshots/ – Dashboard images:
+https://github.com/priyasagineti/E---Commerce-sales--Analytics/blob/main/Screenshot%20-%20Dashboard%201.jpeg
 
 ## Skills Demonstrated
 Python | Pandas | NumPy | SQL | PostgreSQL | Power BI | DAX | Data Cleaning | Data Visualization | Business Analysis
