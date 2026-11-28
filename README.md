@@ -19,7 +19,6 @@ The project uses Python, PostgreSQL and Power BI to transform raw transaction da
 - Python
 - Pandas
 - NumPy
-- Matplotlib
 - PostgreSQL
 - SQL
 - Microsoft Power BI
@@ -60,7 +59,7 @@ The analysis is designed to identify:
 
 ## Repository Structure
 - Python/ – Ecommerce - https://github.com/priyasagineti/E---Commerce-sales--Analytics/blob/main/Ecommerce%20-%20Python.py
-- Cleaned Data - 
+- Cleaned Data - https://github.com/priyasagineti/E---Commerce-sales--Analytics/blob/main/cleaned_valid_sales.zip
 - SQL/ – SQL queries - https://github.com/priyasagineti/E---Commerce-sales--Analytics/blob/main/sql%20main%20project.sql
 - PowerBI/ – Power BI dashboard
 - Dashboard_Screenshots/ – Dashboard images:
