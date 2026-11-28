@@ -64,6 +64,7 @@ The analysis is designed to identify:
 - PowerBI/ – Power BI dashboard
 - Dashboard_Screenshots/ – Dashboard images:
 https://github.com/priyasagineti/E---Commerce-sales--Analytics/blob/main/Screenshot%20-%20Dashboard%201.jpeg
+https://github.com/priyasagineti/E---Commerce-sales--Analytics/blob/main/Screenshot%20-%20Dashboard%202.jpeg
 
 ## Skills Demonstrated
 Python | Pandas | NumPy | SQL | PostgreSQL | Power BI | DAX | Data Cleaning | Data Visualization | Business Analysis
