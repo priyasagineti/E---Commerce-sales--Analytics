@@ -38,7 +38,6 @@ The objective is to analyze sales performance, product trends, customer behaviou
 | [Python Analysis](Ecommerce%20-%20Python.py) | Python data cleaning and analysis |
 | [Cleaned Dataset](cleaned_valid_sales.zip) | Processed transaction data |
 | [SQL Project](sql%20main%20project.sql) | PostgreSQL database and analysis queries |
-| Power BI Dashboard | Add PBIX file when uploaded |
 
 ## 🔄 Project Workflow
 
@@ -130,12 +129,12 @@ Python | Pandas | NumPy | PostgreSQL | SQL | Power BI | Power Query | DAX | Data
 
 ## 👨‍💻 About Me
 
-Aspiring Data Analyst with practical project experience in Python, SQL, PostgreSQL and Power BI.
+Aspiring Business/Data Analyst with practical project experience in Python, SQL, PostgreSQL and Power BI.
 
 Interested in transforming complex datasets into actionable business insights and supporting data-driven decision-making.
 
 **GitHub:** https://github.com/priyasagineti
-
+**Linkedln :** https://www.linkedin.com/in/priya-sagineti-a171aa337/
 **LinkedIn:** Add your LinkedIn profile URL here.
 
 ---
