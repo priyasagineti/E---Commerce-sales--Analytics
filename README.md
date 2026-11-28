@@ -59,7 +59,7 @@ The analysis is designed to identify:
 - Geographic sales opportunities.
 
 ## Repository Structure
-- Python/ – Python scripts
+- Python/ – Ecommerce - Python.py
 - SQL/ – SQL queries
 - PowerBI/ – Power BI dashboard
 - Dashboard_Screenshots/ – Dashboard images
@@ -69,4 +69,4 @@ The analysis is designed to identify:
 Python | Pandas | NumPy | SQL | PostgreSQL | Power BI | DAX | Data Cleaning | Data Visualization | Business Analysis
 
 ## Author
-Data Analyst Portfolio Project
+Data/Business Analyst Portfolio Project
