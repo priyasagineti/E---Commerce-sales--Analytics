@@ -1,74 +1,143 @@
-# E---Commerce-sales--Analytics
-End-to-end E-commerce Sales Analysis using Python, PostgreSQL and Power BI.
-# E-Commerce Sales Analytics Project
+# 🛒 E-Commerce Sales Analytics
+### End-to-End Data Analytics Project | Python • PostgreSQL • Power BI
 
-## Project Overview
-This project focuses on analyzing e-commerce sales transactions to identify revenue trends, product performance, customer behaviour and geographic sales performance.
+## 📌 Project Overview
 
-The project uses Python, PostgreSQL and Power BI to transform raw transaction data into meaningful business insights.
+An end-to-end E-Commerce Sales Analytics project focused on transforming raw retail transaction data into meaningful business insights.
 
-## Business Objectives
+This project uses Python for data cleaning and preprocessing, PostgreSQL for database management and SQL analysis, and Microsoft Power BI for interactive dashboard development.
+
+The objective is to analyze sales performance, product trends, customer behaviour and geographic revenue distribution to support data-driven business decisions.
+
+## 🎯 Business Objectives
+
 - Analyze overall sales and revenue performance.
 - Identify top-performing products.
-- Understand country-wise sales performance.
-- Analyze customer purchasing patterns.
-- Track monthly revenue trends.
-- Support data-driven business decisions.
+- Evaluate country-wise sales performance.
+- Understand customer purchasing patterns.
+- Analyze monthly and yearly revenue trends.
+- Identify business opportunities through data analysis.
 
-## Tools & Technologies
-- Python
-- Pandas
-- NumPy
-- PostgreSQL
-- SQL
-- Microsoft Power BI
-- Power Query
-- DAX
+## 🛠️ Tools & Technologies
 
-## Project Workflow
+| Technology | Application |
+|---|---|
+| Python | Data cleaning and preprocessing |
+| Pandas | Data manipulation |
+| NumPy | Numerical operations |
+| PostgreSQL | Database management |
+| SQL | Business data analysis |
+| Power BI | Interactive dashboards |
+| Power Query | Data transformation |
+| DAX | KPI calculations |
 
-### 1. Data Cleaning – Python
-- Imported transaction data using Pandas.
-- Handled missing values.
+## 📂 Project Files
+
+| File | Description |
+|---|---|
+| [Python Analysis](Ecommerce%20-%20Python.py) | Python data cleaning and analysis |
+| [Cleaned Dataset](cleaned_valid_sales.zip) | Processed transaction data |
+| [SQL Project](sql%20main%20project.sql) | PostgreSQL database and analysis queries |
+| Power BI Dashboard | Add PBIX file when uploaded |
+
+## 🔄 Project Workflow
+
+### 1. Data Cleaning & Preprocessing – Python
+
+- Imported and combined Excel datasets using Pandas.
+- Renamed columns for consistency.
+- Handled missing product descriptions.
 - Removed verified duplicate records.
 - Cleaned text columns.
 - Performed data validation.
-- Prepared the dataset for SQL analysis.
+- Prepared cleaned data for SQL analysis.
 
-### 2. Data Analysis – PostgreSQL
-- Created the retail_sales table.
-- Analyzed total revenue and orders.
-- Performed country-wise revenue analysis.
-- Analyzed product performance.
-- Used SQL aggregations and JOIN operations.
+### 2. Database Management & Analysis – PostgreSQL
+
+Created a database named `ecommerce_analytics` and a table named `retail_sales`.
+
+SQL analysis includes:
+
+- Total revenue calculation.
+- Total orders and unique customer analysis.
+- Country-wise revenue analysis.
+- Product performance analysis.
+- Missing customer ID analysis.
+- Aggregations and JOIN queries.
 
 ### 3. Dashboard Development – Power BI
-Created interactive dashboards covering:
 
-- Executive Sales Overview
-- Product Performance Analysis
-- Customer & Geographic Analysis
+Designed a three-page interactive sales analytics dashboard.
 
-### 4. Business Insights
-The analysis is designed to identify:
-- Highest-revenue countries.
-- Top-performing products.
-- Monthly sales patterns.
-- Customer contribution.
-- Geographic sales opportunities.
+**Page 1 – Executive Sales Overview**
+- Total Revenue
+- Total Orders
+- Total Customers
+- Total Quantity Sold
+- Monthly Revenue Trends
+- Country-wise Revenue
 
-## Repository Structure
-- Python/ – Ecommerce - https://github.com/priyasagineti/E---Commerce-sales--Analytics/blob/main/Ecommerce%20-%20Python.py
-- Cleaned Data - https://github.com/priyasagineti/E---Commerce-sales--Analytics/blob/main/cleaned_valid_sales.zip
-- SQL/ – SQL queries - https://github.com/priyasagineti/E---Commerce-sales--Analytics/blob/main/sql%20main%20project.sql
-- PowerBI/ – Power BI dashboard
-- Dashboard_Screenshots/ – Dashboard images:
-https://github.com/priyasagineti/E---Commerce-sales--Analytics/blob/main/Screenshot%20-%20Dashboard%201.jpeg
-https://github.com/priyasagineti/E---Commerce-sales--Analytics/blob/main/Screenshot%20-%20Dashboard%202.jpeg
-https://github.com/priyasagineti/E---Commerce-sales--Analytics/blob/main/Screenshot%20-%20Dashboard%203.jpeg
+**Page 2 – Product Performance Analysis**
+- Top 10 Products by Revenue
+- Top 10 Products by Quantity
+- Product Revenue Analysis
+- Average Selling Price
 
-## Skills Demonstrated
-Python | Pandas | NumPy | SQL | PostgreSQL | Power BI | DAX | Data Cleaning | Data Visualization | Business Analysis
+**Page 3 – Customer & Geographic Analysis**
+- Customer KPIs
+- Country-wise Revenue
+- Country-wise Orders
+- Geographic Sales Distribution
+- Revenue Contribution by Country
 
-## Author
-Data/Business Analyst Portfolio Project
+## 📊 Dashboard Screenshots
+
+### 1. Executive Sales Overview
+
+![Executive Sales Dashboard](Screenshot%20-%20Dashboard%201.jpeg)
+
+### 2. Product Performance Analysis
+
+![Product Analysis Dashboard](Screenshot%20-%20Dashboard%202.jpeg)
+
+### 3. Country-Wise Sales Overview
+
+![Country Sales Dashboard](Screenshot%20-%20Dashboard%203.jpeg)
+
+## 📈 Key Performance Indicators
+
+- Total Revenue
+- Total Orders
+- Total Customers
+- Total Quantity Sold
+- Average Order Value
+- Average Selling Price
+- Revenue Contribution %
+- Country Ranking
+
+## 💡 Business Questions
+
+1. Which countries generate the highest revenue?
+2. Which products contribute the most to total sales?
+3. What are the monthly revenue trends?
+4. Which countries generate the highest number of orders?
+5. How does customer contribution vary?
+6. Which geographic markets offer potential business opportunities?
+
+## 🧠 Skills Demonstrated
+
+Python | Pandas | NumPy | PostgreSQL | SQL | Power BI | Power Query | DAX | Data Cleaning | Data Analysis | Data Visualization | Business Intelligence
+
+## 👨‍💻 About Me
+
+Aspiring Data Analyst with practical project experience in Python, SQL, PostgreSQL and Power BI.
+
+Interested in transforming complex datasets into actionable business insights and supporting data-driven decision-making.
+
+**GitHub:** https://github.com/priyasagineti
+
+**LinkedIn:** Add your LinkedIn profile URL here.
+
+---
+
+⭐ Thank you for exploring my E-Commerce Sales Analytics project!
